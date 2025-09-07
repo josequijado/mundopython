@@ -1,0 +1,16 @@
+{% extends "blog/base.html" %}
+
+{% block contenido %}
+  <div class="main_barra_categorias">
+    {% include "common/_categorias.html" %}
+  </div>
+
+  <div class="main_buscador">
+    {% include 'common/_buscador.html' %}
+  </div>
+
+  <div class="main_contenido">
+    {% include 'common/_presentation.html' %}
+  </div>
+
+{% endblock contenido %}

@@ -1,0 +1,10 @@
+{% block head_title %}{% trans "Resultado de Búsqueda" %}{% endblock head_title %}
+
+{% block contenido %}
+<div class="container py-5">
+    <h1>{% trans "Resultado de búsqueda" %}</h1>
+    
+    {# Usamos blocktrans para poder incluir la variable 'query' y la etiqueta <strong> #}
+    <p>{% blocktrans %}Has buscado: <strong>{{ query }}</strong>{% endblocktrans %}</p>
+</div>
+{% endblock contenido %}

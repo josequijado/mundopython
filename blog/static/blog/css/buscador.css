@@ -1,0 +1,66 @@
+.btn-yellow, .btn-buscar, .btn-blue {
+  display: inline-block;
+  text-align: center;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px; }
+
+.btn-yellow, .btn-buscar {
+  background: var(--amarillo-python);
+  color: var(--azul-python); }
+
+.btn-yellow:hover, .btn-buscar:hover {
+  filter: brightness(1.1); }
+
+.btn-blue {
+  background: var(--azul-python);
+  color: var(--amarillo-python); }
+
+.btn-blue:hover {
+  filter: brightness(1.1); }
+
+.btn-contacto {
+  margin-left: auto; }
+
+.btn-group {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--gap-botones);
+  width: max-content; }
+
+.btn-registro {
+  grid-column: 1; }
+
+.btn-acceso {
+  grid-column: 2; }
+
+.btn-pass {
+  grid-column: 1/-1; }
+
+.form-buscador {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  height: 100%;
+  width: 100%; }
+
+.campo-buscador {
+  flex-grow: 1;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  border: none;
+  background-color: var(--amarillo-python);
+  color: var(--azul-python);
+  font-weight: bold;
+  font-size: 1rem; }
+  .campo-buscador::placeholder {
+    color: var(--azul-python);
+    opacity: 0.8; }
+
+.btn-buscar {
+  padding: 8px 16px;
+  border-radius: 999px; }
+
+/*# sourceMappingURL=buscador.css.map */

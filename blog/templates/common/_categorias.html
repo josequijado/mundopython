@@ -1,0 +1,12 @@
+
+<div class="barra-categorias">
+  {% if categorias %}
+    {% for categoria in categorias %}
+      <a href="{% url 'ver_categoria' categoria.slug %}" class="btn-categorias">
+        {{ categoria.nombre }}
+      </a>
+    {% endfor %}
+  {% else %}
+    <p>{% trans "No hay categorías disponibles." %}</p>
+  {% endif %}
+</div>

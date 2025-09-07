@@ -1,0 +1,33 @@
+{# En blog/templates/common/_presentation.html #}
+{% load static %}
+
+
+<div class="presentation-container">
+  <h1 class="bienvenida">{% trans "Bienvenid@ a" %}</h1>
+
+  <div class="presentation-logo">
+    <img src="{% static 'blog/images/rotulo_azul.png' %}" alt="{% trans 'mundopython.es' %}" class="rotulo-presentation">
+  </div>
+
+  <p class="slogan">
+    {% trans "Tu lugar para aprender, compartir y conectar con la comunidad hispana de Python." %}
+  </p>
+
+  <div class="presentation-bottom">
+    <img src="{% static 'blog/images/logo_python.png' %}" alt="{% trans 'Logo Python' %}" class="logo-bottom">
+  </div>
+
+  {# --- Bloque dinámico según el estado de autenticación --- #}
+  {% if user.is_authenticated %}
+    {# Si el usuario SÍ ha iniciado sesión, muestra el mensaje de bienvenida #}
+    <div class="contenido-adicional text-center p-3">
+        <h3 class="text-python-blue">{% trans "¡Hola de nuevo!" %}</h3>
+        <p class="text-python-blue">{% trans "Es un placer verte por aquí. Sumérgete en el universo de Python explorando las últimas entradas o compartiendo tus conocimientos con la comunidad." %}</p>
+    </div>
+
+  {% else %}
+    {# Si el usuario NO ha iniciado sesión, muestra los botones de redes sociales #}
+    {% include "common/_redes_sociales.html" %}
+  {% endif %}
+
+</div>

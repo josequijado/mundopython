@@ -1,0 +1,91 @@
+{% extends "blog/base.html" %}
+
+{% load static %}
+
+{% block head_title %}{% trans "Registro" %}{% endblock head_title %}
+
+{% block contenido %}
+<div class="container-fluid bg-amarillo-python py-5">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-10 col-xl-8">
+                <div class="card shadow-sm">
+                    <div class="card-body p-4 card-body-amarillo" id="signup-container">
+
+                        <div class="text-center mb-4">
+                            <h4 class="card-title fw-bold text-python-blue">{% trans "Registro de Nuevo Usuario" %}</h4>
+                            <p class="small fw-bold text-python-blue">
+                                {% blocktrans %}¿Ya tienes una cuenta? <a href="{{ login_url }}">Inicia sesión</a>.{% endblocktrans %}
+                            </p>
+                        </div>
+
+                        <div class="row g-0 align-items-center">
+                            <div class="col-md-6 d-none d-md-flex justify-content-center p-3">
+                                {% include "common/_redes_sociales.html" %}
+                            </div>
+
+                            <div class="col-md-6 p-3">
+                                <form class="signup campos-formulario-amarillos" id="signup_form" method="post" action="{% url 'account_signup' %}">
+                                    {% csrf_token %}
+
+                                    <!-- Renderizado Manual con el filtro corregido -->
+                                    <div class="mb-3">
+                                        <label for="{{ form.email.id_for_label }}" class="form-label">{% trans "Correo electrónico" %} *</label>
+                                        {{ form.email|add_attr:"placeholder:tu@email.com, autocomplete:off" }}
+                                        {% for error in form.email.errors %}<div class="invalid-feedback d-block">{{ error }}</div>{% endfor %}
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="{{ form.nickname.id_for_label }}" class="form-label">{% trans "Apodo (será público)" %} *</label>
+                                        {{ form.nickname|add_attr:"placeholder:Tu alias en la comunidad, autocomplete:off" }}
+                                        {% for error in form.nickname.errors %}<div class="invalid-feedback d-block">{{ error }}</div>{% endfor %}
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="{{ form.username.id_for_label }}" class="form-label">{% trans "Nombre completo (opcional)" %}</label>
+                                        {{ form.username|add_attr:"placeholder:Tu nombre real, autocomplete:off" }}
+                                        {% for error in form.username.errors %}<div class="invalid-feedback d-block">{{ error }}</div>{% endfor %}
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="{{ form.comentario_publico.id_for_label }}" class="form-label">{% trans "Biografía (opcional)" %}</label>
+                                        {{ form.comentario_publico|add_attr:"placeholder:Cuéntanos un poco sobre ti..., autocomplete:off" }}
+                                        {% for error in form.comentario_publico.errors %}<div class="invalid-feedback d-block">{{ error }}</div>{% endfor %}
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="{{ form.password.id_for_label }}" class="form-label">{% trans "Clave" %} *</label>
+                                        {{ form.password|add_attr:"placeholder:Elige una clave segura, autocomplete:new-password" }}
+                                        {% for error in form.password.errors %}<div class="invalid-feedback d-block">{{ error }}</div>{% endfor %}
+                                    </div>
+                                    <div class="mb-3">
+                                        <label for="{{ form.password2.id_for_label }}" class="form-label">{% trans "Confirmar Clave" %} *</label>
+                                        {{ form.password2|add_attr:"placeholder:Vuelve a escribir la clave, autocomplete:new-password" }}
+                                        {% for error in form.password2.errors %}<div class="invalid-feedback d-block">{{ error }}</div>{% endfor %}
+                                    </div>
+                                    
+                                    {% for field in form.hidden_fields %}
+                                        {{ field }}
+                                    {% endfor %}
+
+                                    {% if form.non_field_errors %}
+                                        <div class="alert alert-danger">
+                                            {% for error in form.non_field_errors %}
+                                                <p>{{ error }}</p>
+                                            {% endfor %}
+                                        </div>
+                                    {% endif %}
+                                    
+                                    {% if redirect_field_value %}
+                                        <input type="hidden" name="{{ redirect_field_name }}" value="{{ redirect_field_value }}" />
+                                    {% endif %}
+                                    
+                                    <div class="d-grid mt-4">
+                                        <button class="btn btn-primary" type="submit">{% trans "Registrarse" %}</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock contenido %}

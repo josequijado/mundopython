@@ -1,0 +1,1 @@
+{%- load i18n %}{% trans "Confirma tu dirección de correo en MundoPython.es" %}

@@ -1,0 +1,393 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-09-01 23:35+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Report-Msg-Bugs-To: \n"
+
+#: blog/admin.py:54
+msgid "Información personal"
+msgstr "Información personal"
+
+#: blog/admin.py:55
+msgid "Permisos"
+msgstr "Permisos"
+
+#: blog/admin.py:61
+msgid "Tipo de usuario"
+msgstr "Tipo de usuario"
+
+#: blog/admin.py:62
+msgid "Fechas importantes"
+msgstr "Fechas importantes"
+
+#: blog/apps.py:9
+msgid "Gestión del Blog"
+msgstr "Gestión del Blog"
+
+#: blog/forms.py:28
+msgid "Ese apodo ya está en uso."
+msgstr "Ese apodo ya está en uso."
+
+#: blog/templates/404.html:6
+msgid "😕 Vaya... esta página no existe"
+msgstr "😕 Vaya... esta página no existe"
+
+#: blog/templates/404.html:7
+msgid ""
+"La dirección que has escrito no lleva a ninguna parte. Quizá la URL está mal"
+" escrita o la página fue eliminada."
+msgstr ""
+"La dirección que has escrito no lleva a ninguna parte. Quizá la URL está mal"
+" escrita o la página fue eliminada."
+
+#: blog/templates/404.html:8
+msgid "Volver a la página principal"
+msgstr "Volver a la página principal"
+
+#: blog/templates/blog/base.html:10 blog/templates/blog/base.html:22
+#: blog/templates/blog/base.html:62 blog/templates/common/_presentation.html:9
+msgid "mundopython.es"
+msgstr "mundopython.es"
+
+#: blog/templates/blog/base.html:21
+msgid "Logo"
+msgstr "Logo"
+
+#: blog/templates/blog/base.html:26
+#, python-format
+msgid "Hola, %(user.username)s"
+msgstr "Hola, %(user.username)s"
+
+#: blog/templates/blog/base.html:33
+msgid "Salir"
+msgstr "Salir"
+
+#: blog/templates/blog/base.html:36 templates/account/signup.html:5
+msgid "Registro"
+msgstr "Registro"
+
+#: blog/templates/blog/base.html:37
+msgid "Acceso"
+msgstr "Acceso"
+
+#: blog/templates/blog/base.html:38
+msgid "Contraseña olvidada"
+msgstr "Contraseña olvidada"
+
+#: blog/templates/blog/base.html:51
+msgid "Cerrar"
+msgstr "Cerrar"
+
+#: blog/templates/blog/base.html:64 blog/templates/blog/contacto.html:5
+msgid "Contacto"
+msgstr "Contacto"
+
+#: blog/templates/blog/contacto.html:12
+msgid "Ponte en Contacto"
+msgstr "Ponte en Contacto"
+
+#: blog/templates/blog/contacto.html:13
+msgid ""
+"¿Tienes alguna duda, sugerencia o quieres colaborar? Rellena el siguiente "
+"formulario y te responderemos lo antes posible."
+msgstr ""
+"¿Tienes alguna duda, sugerencia o quieres colaborar? Rellena el siguiente "
+"formulario y te responderemos lo antes posible."
+
+#: blog/templates/blog/contacto.html:22
+msgid "Tu Nombre"
+msgstr "Tu Nombre"
+
+#: blog/templates/blog/contacto.html:27
+msgid "Tu Email"
+msgstr "Tu Email"
+
+#: blog/templates/blog/contacto.html:31
+msgid "Asunto"
+msgstr "Asunto"
+
+#: blog/templates/blog/contacto.html:37
+msgid "Mensaje"
+msgstr "Mensaje"
+
+#: blog/templates/blog/contacto.html:45
+msgid "Archivo Adjunto (Opcional)"
+msgstr "Archivo Adjunto (Opcional)"
+
+#: blog/templates/blog/contacto.html:48 blog/templates/common/_buscador.html:7
+msgid "Buscar"
+msgstr "Buscar"
+
+#: blog/templates/blog/contacto.html:49
+msgid "Ningún archivo seleccionado"
+msgstr "Ningún archivo seleccionado"
+
+#: blog/templates/blog/contacto.html:55
+msgid "Enviar Mensaje"
+msgstr "Enviar Mensaje"
+
+#: blog/templates/blog/contenidos/categorias.html:4
+#: blog/templates/blog/contenidos/categorias.html:8
+msgid "Categoría:"
+msgstr "Categoría:"
+
+#: blog/templates/blog/detalle_entrada.html:4
+msgid "Detalle de la Entrada"
+msgstr "Detalle de la Entrada"
+
+#: blog/templates/blog/detalle_entrada.html:7
+msgid "Detalle de la entrada"
+msgstr "Detalle de la entrada"
+
+#: blog/templates/blog/detalle_entrada.html:10
+#, python-format
+msgid "Slug recibido: %(slug)s"
+msgstr "Slug recibido: %(slug)s"
+
+#: blog/templates/blog/detalle_entrada.html:12
+msgid "Aquí se mostrará el contenido completo de la entrada."
+msgstr "Aquí se mostrará el contenido completo de la entrada."
+
+#: blog/templates/blog/inicio.html:4
+msgid "Inicio"
+msgstr "Inicio"
+
+#: blog/templates/blog/inicio.html:7
+msgid "Entradas recientes"
+msgstr "Entradas recientes"
+
+#: blog/templates/blog/inicio.html:12
+msgid "Sin entradas."
+msgstr "Sin entradas."
+
+#: blog/templates/blog/resultado_busqueda.html:1
+msgid "Resultado de Búsqueda"
+msgstr "Resultado de Búsqueda"
+
+#: blog/templates/blog/resultado_busqueda.html:5
+msgid "Resultado de búsqueda"
+msgstr "Resultado de búsqueda"
+
+#: blog/templates/blog/resultado_busqueda.html:8
+#, python-format
+msgid "Has buscado: <strong>%(query)s</strong>"
+msgstr "Has buscado: <strong>%(query)s</strong>"
+
+#: blog/templates/common/_buscador.html:3
+msgid "Buscar en MundoPython..."
+msgstr "Buscar en MundoPython..."
+
+#: blog/templates/common/_categorias.html:10
+msgid "No hay categorías disponibles."
+msgstr "No hay categorías disponibles."
+
+#: blog/templates/common/_presentation.html:6
+msgid "Bienvenid@ a"
+msgstr "Bienvenid@ a"
+
+#: blog/templates/common/_presentation.html:13
+msgid ""
+"Tu lugar para aprender, compartir y conectar con la comunidad hispana de "
+"Python."
+msgstr ""
+"Tu lugar para aprender, compartir y conectar con la comunidad hispana de "
+"Python."
+
+#: blog/templates/common/_presentation.html:17
+msgid "Logo Python"
+msgstr "Logo Python"
+
+#: blog/templates/common/_presentation.html:24
+msgid "¡Hola de nuevo!"
+msgstr "¡Hola de nuevo!"
+
+#: blog/templates/common/_presentation.html:25
+msgid ""
+"Es un placer verte por aquí. Sumérgete en el universo de Python explorando "
+"las últimas entradas o compartiendo tus conocimientos con la comunidad."
+msgstr ""
+"Es un placer verte por aquí. Sumérgete en el universo de Python explorando "
+"las últimas entradas o compartiendo tus conocimientos con la comunidad."
+
+#: blog/templates/common/_redes_sociales.html:5
+msgid "Acceder con Google"
+msgstr "Acceder con Google"
+
+#: blog/templates/common/_redes_sociales.html:6
+msgid "Google"
+msgstr "Google"
+
+#: blog/templates/common/_redes_sociales.html:9
+msgid "Acceder con Facebook"
+msgstr "Acceder con Facebook"
+
+#: blog/templates/common/_redes_sociales.html:10
+msgid "Facebook"
+msgstr "Facebook"
+
+#: blog/templates/common/_redes_sociales.html:13
+msgid "Acceder con GitHub"
+msgstr "Acceder con GitHub"
+
+#: blog/templates/common/_redes_sociales.html:14
+msgid "GitHub"
+msgstr "GitHub"
+
+#: blog/templates/common/_redes_sociales.html:17
+msgid "Acceder con X"
+msgstr "Acceder con X"
+
+#: blog/templates/common/_redes_sociales.html:18
+msgid "X"
+msgstr "X"
+
+#: blog/templates/common/_redes_sociales.html:21
+msgid "Acceder con Instagram"
+msgstr "Acceder con Instagram"
+
+#: blog/templates/common/_redes_sociales.html:22
+msgid "Instagram"
+msgstr "Instagram"
+
+#: templates/account/email/email_confirmation_signup_message.txt:2
+#, python-format
+msgid "Hola %(user.username)s,"
+msgstr "Hola %(user.username)s,"
+
+#: templates/account/email/email_confirmation_signup_message.txt:4
+msgid "¡Bienvenido/a a MundoPython.es!"
+msgstr "¡Bienvenido/a a MundoPython.es!"
+
+#: templates/account/email/email_confirmation_signup_message.txt:6
+msgid ""
+"Para completar tu registro y activar tu cuenta, por favor, haz clic en el "
+"siguiente enlace:"
+msgstr ""
+"Para completar tu registro y activar tu cuenta, por favor, haz clic en el "
+"siguiente enlace:"
+
+#: templates/account/email/email_confirmation_signup_message.txt:9
+msgid ""
+"Si el enlace no funciona, por favor, copia y pega la siguiente URL en tu "
+"navegador:"
+msgstr ""
+"Si el enlace no funciona, por favor, copia y pega la siguiente URL en tu "
+"navegador:"
+
+#: templates/account/email/email_confirmation_signup_message.txt:12
+msgid "¡Gracias por unirte a nuestra comunidad!"
+msgstr "¡Gracias por unirte a nuestra comunidad!"
+
+#: templates/account/email/email_confirmation_signup_message.txt:14
+msgid "El equipo de MundoPython.es"
+msgstr "El equipo de MundoPython.es"
+
+#: templates/account/email/email_confirmation_signup_subject.txt:1
+msgid "Confirma tu dirección de correo en MundoPython.es"
+msgstr "Confirma tu dirección de correo en MundoPython.es"
+
+#: templates/account/login.html:7
+msgid "Iniciar Sesión"
+msgstr "Iniciar Sesión"
+
+#: templates/account/login.html:18
+msgid "Acceso de Usuario"
+msgstr "Acceso de Usuario"
+
+#: templates/account/login.html:20
+#, python-format
+msgid "¿Aún no tienes una cuenta? <a href=\"%(signup_url)s\">Regístrate</a>."
+msgstr "¿Aún no tienes una cuenta? <a href=\"%(signup_url)s\">Regístrate</a>."
+
+#: templates/account/login.html:33
+msgid "Correo o apodo"
+msgstr "Correo o apodo"
+
+#: templates/account/login.html:34
+msgid "Escribe tu correo o apodo"
+msgstr "Escribe tu correo o apodo"
+
+#: templates/account/login.html:40 templates/account/signup.html:48
+msgid "Clave"
+msgstr "Clave"
+
+#: templates/account/login.html:41
+msgid "Introduce tu clave"
+msgstr "Introduce tu clave"
+
+#: templates/account/login.html:50
+msgid "Recuérdame"
+msgstr "Recuérdame"
+
+#: templates/account/login.html:59
+msgid "Acceder"
+msgstr "Acceder"
+
+#: templates/account/password_reset.html:4
+#: templates/account/password_reset.html:12
+msgid "Restablecer Contraseña"
+msgstr "Restablecer Contraseña"
+
+#: templates/account/password_reset.html:13
+msgid ""
+"¿Has olvidado tu contraseña? Introduce tu correo y te enviaremos las "
+"instrucciones para establecer una nueva."
+msgstr ""
+"¿Has olvidado tu contraseña? Introduce tu correo y te enviaremos las "
+"instrucciones para establecer una nueva."
+
+#: templates/account/password_reset.html:19 templates/account/signup.html:32
+msgid "Correo electrónico"
+msgstr "Correo electrónico"
+
+#: templates/account/password_reset.html:20
+msgid "Introduce tu correo electrónico"
+msgstr "Introduce tu correo electrónico"
+
+#: templates/account/password_reset.html:25
+msgid "Enviar enlace de reseteo"
+msgstr "Enviar enlace de reseteo"
+
+#: templates/account/signup.html:16
+msgid "Registro de Nuevo Usuario"
+msgstr "Registro de Nuevo Usuario"
+
+#: templates/account/signup.html:18
+#, python-format
+msgid "¿Ya tienes una cuenta? <a href=\"%(login_url)s\">Inicia sesión</a>."
+msgstr "¿Ya tienes una cuenta? <a href=\"%(login_url)s\">Inicia sesión</a>."
+
+#: templates/account/signup.html:36
+msgid "Apodo (será público)"
+msgstr "Apodo (será público)"
+
+#: templates/account/signup.html:40
+msgid "Nombre completo (opcional)"
+msgstr "Nombre completo (opcional)"
+
+#: templates/account/signup.html:44
+msgid "Biografía (opcional)"
+msgstr "Biografía (opcional)"
+
+#: templates/account/signup.html:52
+msgid "Confirmar Clave"
+msgstr "Confirmar Clave"
+
+#: templates/account/signup.html:61
+msgid "Registrarse"
+msgstr "Registrarse"

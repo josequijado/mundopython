@@ -1,0 +1,52 @@
+// En blog/static/blog/sass/common/_forms.sass
+
+@use "variables"
+
+// ==========================================================
+// ==      SISTEMA DE TEMAS PARA FORMULARIOS               ==
+// ==========================================================
+
+// --- Tema Amarillo (Fondo Amarillo, Texto Azul) ---
+// Nota: he corregido el nombre de la clase a guiones para ser consistente
+.campos-formulario-amarillos
+  .form-control, .form-control:focus
+    background-color: var(--amarillo-python)
+    color: var(--azul-python)
+    border: variables.$bordes-campos-amarillos
+    box-shadow: none
+    &::placeholder
+      color: lighten(#306998, 20%)
+
+  .form-check-input
+    background-color: var(--amarillo-python)
+    border: variables.$bordes-campos-amarillos
+    box-shadow: none
+    &:checked
+      background-color: var(--azul-python)
+      border-color: var(--azul-python)
+
+  .form-label, .form-check-label
+    color: var(--azul-python)
+    font-weight: bold
+
+// --- Tema Azul (Fondo Azul, Texto Amarillo) ---
+.campos-formulario-azules
+  .form-control, .form-control:focus
+    background-color: var(--azul-python)
+    color: var(--amarillo-python)
+    border: variables.$bordes-campos-azules
+    box-shadow: none
+    &::placeholder
+      color: darken(#FFD43B, 20%)
+
+  .form-check-input
+    background-color: var(--azul-python)
+    border: variables.$bordes-campos-azules
+    box-shadow: none
+    &:checked
+      background-color: var(--amarillo-python)
+      border-color: var(--amarillo-python)
+
+  .form-label, .form-check-label
+    color: var(--amarillo-python)
+    font-weight: bold

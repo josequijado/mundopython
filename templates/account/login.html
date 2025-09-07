@@ -1,0 +1,68 @@
+{% extends "blog/base.html" %}
+
+{% load static %}
+
+{% block head_title %}{% trans "Iniciar Sesión" %}{% endblock head_title %}
+
+
+{% block contenido %}
+<div class="container-fluid bg-amarillo-python py-5">
+    <div class="container">
+        <div class="row justify-content-center">
+            <div class="col-lg-10 col-xl-8">
+                <div class="card shadow-sm" id="login-container">
+                    <div class="card-body card-body-amarillo p-4">
+
+                        <div class="text-center mb-4">
+                            <h4 class="card-title fw-bold text-python-blue">{% trans "Acceso de Usuario" %}</h4>
+                            <p class="small fw-bold text-python-blue">
+                                {% blocktrans %}¿Aún no tienes una cuenta? <a href="{{ signup_url }}">Regístrate</a>.{% endblocktrans %}
+                            </p>
+                        </div>
+
+                        <div class="row g-0 align-items-center">
+                            <div class="col-md-6 d-none d-md-flex justify-content-center p-3">
+                                {% include "common/_redes_sociales.html" %}
+                            </div>
+                            <div class="col-md-6 p-3">
+                                <form class="login campos-formulario-amarillos no-js" id="login_form" method="post" autocomplete="off" action="{% url 'account_login' %}">
+                                    {% csrf_token %}
+
+                                    <div class="mb-3">
+                                        <label for="{{ form.login.id_for_label }}" class="form-label">{% trans "Correo o apodo" %}</label>
+                                        {{ form.login|add_attr:"placeholder:Escribe tu correo o apodo, autocomplete:off" }}
+                                        {% for error in form.login.errors %}<div class="invalid-feedback d-block">{{ error }}</div>{% endfor %}
+                                    </div>
+
+                                    <div class="mb-3">
+                                        <label for="{{ form.password.id_for_label }}" class="form-label">{% trans "Clave" %}</label>
+                                        {{ form.password|add_attr:"placeholder:Introduce tu clave, autocomplete:off" }}
+                                        {% for error in form.password.errors %}<div class="invalid-feedback d-block">{{ error }}</div>{% endfor %}
+                                    </div>
+
+                                    {% if form.remember %}
+                                    <div class="form-check mb-3">
+                                        {{ form.remember|add_attr:"class:form-check-input" }}
+                                        <label for="{{ form.remember.id_for_label }}" class="form-check-label">
+                                            {% trans "Recuérdame" %}
+                                        </label>
+                                    </div>
+                                    {% endif %}
+                                    
+                                    {% if redirect_field_value %}
+                                        <input type="hidden" name="{{ redirect_field_name }}" value="{{ redirect_field_value }}" />
+                                    {% endif %}
+
+                                    <div class="d-grid mt-4">
+                                        <button class="btn btn-primary" type="submit">{% trans "Acceder" %}</button>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock contenido %}

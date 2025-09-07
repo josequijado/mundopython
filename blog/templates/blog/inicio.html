@@ -1,0 +1,15 @@
+{% extends 'blog/base.html' %}
+
+
+{% block head_title %}{% trans "Inicio" %}{% endblock head_title %}
+
+{% block contenido %}
+  <h2>{% trans "Entradas recientes" %}</h2>
+  <ul>
+    {% for e in entradas %}
+      <li><a href="{% url 'detalle_entrada' slug=e.slug %}">{{e.titulo}}</a></li>
+    {% empty %}
+      <li>{% trans "Sin entradas." %}</li>
+    {% endfor %}
+  </ul>
+{% endblock %}

@@ -1,0 +1,29 @@
+@import common/botones
+
+.form-buscador
+  display: flex
+  align-items: center
+  gap: 10px
+  margin: 0
+  height: 100%
+  width: 100%
+
+.campo-buscador
+  flex-grow: 1
+  padding: 0.5rem 1rem
+  border-radius: 20px
+  border: none
+  background-color: var(--amarillo-python)
+  color: var(--azul-python)
+  font-weight: bold
+  font-size: 1rem
+
+  &::placeholder
+    color: var(--azul-python)
+    opacity: 0.8
+
+.btn-buscar
+  @extend %btn-base
+  @extend .btn-yellow
+  padding: 8px 16px
+  border-radius: 999px

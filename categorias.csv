@@ -1,0 +1,24 @@
+id,nombre,slug
+1,"Introducción a Python",introduccion-a-python
+2,"Programación Orientada a Objetos y Buenas Prácticas",programacion-orientada-a-objetos-y-buenas-practicas
+3,"Automatización de tareas",automatizacion-de-tareas
+4,"Desarrollo web con Django",desarrollo-web-con-django
+5,"Flask y microservicios",flask-y-microservicios
+6,"Interfaces gráficas con PySide6",interfaces-graficas-con-pyside6
+7,"Juegos con Pygame",juegos-con-pygame
+8,"Análisis de datos con Pandas",analisis-de-datos-con-pandas
+9,"Big Data y Python",big-data-y-python
+10,"Inteligencia Artificial y Machine Learning",inteligencia-artificial-y-machine-learning
+11,"Automatización web con Selenium o Playwright",automatizacion-web-con-selenium-o-playwright
+12,"Scraping y minería de datos",scraping-y-mineria-de-datos
+13,"APIs y consumo de servicios web",apis-y-consumo-de-servicios-web
+14,"Bots con Python (Telegram, Discord, etc.)",bots-con-python-telegram-discord-etc
+15,"Python en Raspberry Pi y proyectos IoT",python-en-raspberry-pi-y-proyectos-iot
+16,"Python para ciencia y matemáticas",python-para-ciencia-y-matematicas
+17,"Ciberseguridad y Hacking ético",ciberseguridad-y-hacking-etico
+18,"Gestión de bases de datos con Python",gestion-de-bases-de-datos-con-python
+19,"Programación multihilo y concurrente",programacion-multihilo-y-concurrente
+20,"Optimización y rendimiento del código",optimizacion-y-rendimiento-del-codigo
+21,"Tests y pruebas unitarias",tests-y-pruebas-unitarias
+22,"Python moderno (tipado, decoradores, PEP8…)",python-moderno-tipado-decoradores-pep8
+23,"Desarrollo multiplataforma con Kivy",desarrollo-multiplataforma-con-kivy

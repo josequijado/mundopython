@@ -1,0 +1,35 @@
+/* ---------------- VARIABLES ----------------------------------------- */
+:root {
+    --azul-python:    #306998;
+    --amarillo-python:#FFD43B;
+    --gap-botones:    6px;
+    --alto-cabecera:  100px;
+    --alto-pie:       64px;
+}
+
+/* ---------------- BOTONES COMUNES ---------------------------------- */
+.btn-yellow {
+    background: var(--amarillo-python);
+    color: var(--azul-python);
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    text-align: center;
+    display: inline-block;
+}
+.btn-yellow:hover {
+    filter: brightness(1.1);
+}
+
+.btn-blue {
+    background: var(--azul-python);
+    color: var(--amarillo-python);
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: 600;
+    text-align: center;
+    display: inline-block;
+}
+.btn-blue:hover {
+    filter: brightness(1.1);
+}

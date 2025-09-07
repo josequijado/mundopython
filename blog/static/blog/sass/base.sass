@@ -1,0 +1,111 @@
+@import common/variables
+@import common/botones
+@import common/estructura
+
+// Cabecera
+.cabecera
+  position: fixed
+  top: 0
+  left: 0
+  right: 0
+  height: var(--alto-cabecera)
+  background: var(--azul-python)
+  color: var(--amarillo-python)
+  display: flex
+  align-items: center
+  padding: 0 1.5rem
+  z-index: 1000
+
+// --- Clases de utilidad para colores de fondo ---
+.bg-amarillo-python
+  background-color: var(--amarillo-python)
+  min-height: 100vh
+
+.bg-azul-python
+  background-color: var(--azul-python)
+  min-height: 100vh
+
+.text-python-blue
+  color: var(--azul-python) !important
+
+.text-python-yellow
+  color: var(--amarillo-python) !important
+
+.logo
+  display: flex
+  align-items: center
+  gap: .8rem
+  text-decoration: none
+
+.logo-icono
+  height: 80px
+
+.logo-rotulo
+  height: 80px
+  width: auto
+
+.saludo
+  flex: 1
+  text-align: center
+  font-size: 1.3rem
+  font-weight: 600
+  color: var(--amarillo-python)
+
+
+// Botonera
+.nav-links
+  margin-right: 20px
+
+// Contenido entre cabecera y pie
+.contenido
+  position: absolute
+  top: var(--alto-cabecera)
+  bottom: var(--alto-pie)
+  left: 0
+  right: 0
+  overflow-y: auto
+  background-color: white
+  border: none
+  z-index: 1
+  margin: 0
+  padding: 0
+
+// Pie
+.pie
+  position: fixed
+  bottom: 0
+  left: 0
+  right: 0
+  height: var(--alto-pie)
+  background: var(--amarillo-python)
+  display: flex
+  align-items: center
+  padding: 0 40px 0 1rem
+  gap: 1rem
+  z-index: 1000
+
+.pie-texto
+  flex: 0 0 auto
+
+// Responsive móvil
+@media (max-width: 600px)
+  .cabecera
+    flex-direction: column
+    height: auto
+    padding: .5rem
+
+  .logo-icono, .logo-rotulo
+    height: 60px
+
+  .saludo
+    font-size: 1.1rem
+    margin-top: .25rem
+
+  html
+    --alto-cabecera: 120px
+    --alto-pie: 120px
+
+  .pie
+    flex-direction: column
+    height: auto
+    padding: .75rem 1rem

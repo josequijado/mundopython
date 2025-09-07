@@ -1,0 +1,149 @@
+html {
+  --azul-python: #306998;
+  --amarillo-python: #FFD43B;
+  --gap-botones: 6px;
+  --alto-cabecera: 100px;
+  --alto-pie: 64px; }
+
+.btn-yellow, .btn-blue {
+  display: inline-block;
+  text-align: center;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px; }
+
+.btn-yellow {
+  background: var(--amarillo-python);
+  color: var(--azul-python); }
+
+.btn-yellow:hover {
+  filter: brightness(1.1); }
+
+.btn-blue {
+  background: var(--azul-python);
+  color: var(--amarillo-python); }
+
+.btn-blue:hover {
+  filter: brightness(1.1); }
+
+.btn-contacto {
+  margin-left: auto; }
+
+.btn-group {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--gap-botones);
+  width: max-content; }
+
+.btn-registro {
+  grid-column: 1; }
+
+.btn-acceso {
+  grid-column: 2; }
+
+.btn-pass {
+  grid-column: 1/-1; }
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif; }
+
+ul.errorlist {
+  list-style: none;
+  color: red;
+  margin: 0 0 0.5rem;
+  padding: 0; }
+
+ul.errorlist + input,
+ul.errorlist + textarea {
+  border: 1px solid red; }
+
+.cabecera {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--alto-cabecera);
+  background: var(--azul-python);
+  color: var(--amarillo-python);
+  display: flex;
+  align-items: center;
+  padding: 0 1.5rem;
+  z-index: 1000; }
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  text-decoration: none; }
+
+.logo-icono {
+  height: 80px; }
+
+.logo-rotulo {
+  height: 80px;
+  width: auto; }
+
+.saludo {
+  flex: 1;
+  text-align: center;
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--amarillo-python); }
+
+.nav-links {
+  margin-right: 20px; }
+
+.contenido {
+  position: absolute;
+  top: var(--alto-cabecera);
+  bottom: var(--alto-pie);
+  left: 0;
+  right: 0;
+  overflow-y: auto;
+  background-color: white;
+  border: none;
+  z-index: 1;
+  margin: 0;
+  padding: 0; }
+
+.pie {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: var(--alto-pie);
+  background: var(--amarillo-python);
+  display: flex;
+  align-items: center;
+  padding: 0 40px 0 1rem;
+  gap: 1rem;
+  z-index: 1000; }
+
+.pie-texto {
+  flex: 0 0 auto; }
+
+@media (max-width: 600px) {
+  .cabecera {
+    flex-direction: column;
+    height: auto;
+    padding: 0.5rem; }
+
+  .logo-icono, .logo-rotulo {
+    height: 60px; }
+
+  .saludo {
+    font-size: 1.1rem;
+    margin-top: 0.25rem; }
+
+  html {
+    --alto-cabecera: 120px;
+    --alto-pie: 120px; }
+
+  .pie {
+    flex-direction: column;
+    height: auto;
+    padding: 0.75rem 1rem; } }
+
+/*# sourceMappingURL=base.css.map */

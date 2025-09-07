@@ -1,0 +1,13 @@
+{% extends "blog/base.html" %} {# <-- CORREGIDO: Faltaba "blog/" #}
+
+
+{% block head_title %}{% trans "Detalle de la Entrada" %}{% endblock head_title %}
+
+{% block contenido %}
+  <h1>{% trans "Detalle de la entrada" %}</h1>
+  
+  {# Usamos blocktrans para mezclar texto con la variable del slug #}
+  <p>{% blocktrans %}Slug recibido: {{ slug }}{% endblocktrans %}</p>
+  
+  <p>{% trans "Aquí se mostrará el contenido completo de la entrada." %}</p>
+{% endblock contenido %}

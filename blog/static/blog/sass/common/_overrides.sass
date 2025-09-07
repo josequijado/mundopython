@@ -1,0 +1,16 @@
+// En blog/static/blog/sass/common/_overrides.sass
+
+// Parche para los avisos de 'appearance' de Bootstrap
+
+button, [type="button"], [type="reset"], [type="submit"]
+  -webkit-appearance: button
+  appearance: button // <-- La regla que faltaba
+
+[type="search"]
+  -webkit-appearance: textfield
+  appearance: textfield // <-- La regla que faltaba
+
+::file-selector-button
+  font: inherit
+  -webkit-appearance: button
+  appearance: button // <-- La regla que faltaba

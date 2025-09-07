@@ -1,0 +1,69 @@
+.btn-yellow, .btn-categorias, .btn-blue {
+  display: inline-block;
+  text-align: center;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px; }
+
+.btn-yellow, .btn-categorias {
+  background: var(--amarillo-python);
+  color: var(--azul-python); }
+
+.btn-yellow:hover, .btn-categorias:hover {
+  filter: brightness(1.1); }
+
+.btn-blue {
+  background: var(--azul-python);
+  color: var(--amarillo-python); }
+
+.btn-blue:hover {
+  filter: brightness(1.1); }
+
+.btn-contacto {
+  margin-left: auto; }
+
+.btn-group {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--gap-botones);
+  width: max-content; }
+
+.btn-registro {
+  grid-column: 1; }
+
+.btn-acceso {
+  grid-column: 2; }
+
+.btn-pass {
+  grid-column: 1/-1; }
+
+.barra-categorias {
+  background: var(--azul-python);
+  padding: 1rem;
+  height: calc(100vh - var(--alto-cabecera) - var(--alto-pie));
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--gap-botones);
+  scrollbar-width: thin;
+  scrollbar-color: var(--amarillo-python) var(--azul-python); }
+  .barra-categorias::-webkit-scrollbar {
+    width: 8px; }
+  .barra-categorias::-webkit-scrollbar-track {
+    background: var(--azul-python); }
+  .barra-categorias::-webkit-scrollbar-thumb {
+    background-color: var(--amarillo-python);
+    border-radius: 10px;
+    border: 2px solid var(--azul-python); }
+
+.btn-categorias {
+  width: 90%;
+  text-align: center;
+  white-space: normal;
+  line-height: 1.2;
+  word-wrap: break-word;
+  border-bottom: 1px solid black; }
+
+/*# sourceMappingURL=categorias.css.map */

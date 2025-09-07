@@ -1,0 +1,9 @@
+{% extends "blog/base.html" %}
+
+{% block contenido %}
+  <div class="error-404">
+    <h1>{% trans "😕 Vaya... esta página no existe" %}</h1>
+    <p>{% trans "La dirección que has escrito no lleva a ninguna parte. Quizá la URL está mal escrita o la página fue eliminada." %}</p>
+    <a href="{% url 'inicio' %}" class="btn-volver">{% trans "Volver a la página principal" %}</a>
+  </div>
+{% endblock contenido%}

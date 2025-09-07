@@ -1,0 +1,19 @@
+{
+  "name": "mundopython",
+  "version": "1.0.0",
+  "description": "**Versión actual:** 2025-07-29   **Estado:** En desarrollo (estructura y diseño base completados)",
+  "main": "index.js",
+  "scripts": {
+    "sass": "sass --watch blog/static/blog/sass/main.sass:blog/static/blog/css/main.css",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@popperjs/core": "^2.11.8",
+    "bootstrap": "^5.3.7",
+    "sass": "^1.89.2"
+  },
+  "devDependencies": {}
+}

@@ -1,0 +1,10 @@
+{% extends "blog/base.html" %}
+
+
+{% block head_title %}{% trans "Categoría:" %} {{ categoria_actual.nombre }}{% endblock head_title %} {# <-- CAMBIO #}
+
+{% block contenido %}
+<div class="container-categoria" style="padding: 2rem;">
+    <h1>{% trans "Categoría:" %} {{ categoria_actual.nombre }}</h1> {# <-- CAMBIO #}
+</div>
+{% endblock contenido %}

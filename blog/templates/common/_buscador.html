@@ -1,0 +1,8 @@
+
+
+{% trans "Buscar en MundoPython..." as search_placeholder %}
+
+<form action="{% url 'buscar' %}" method="get" class="form-buscador">
+    <input type="text" name="q" class="campo-buscador" placeholder="{{ search_placeholder }}">
+    <button type="submit" class="btn-buscar">{% trans "Buscar" %}</button>
+</form>

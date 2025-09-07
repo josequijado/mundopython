@@ -1,0 +1,18 @@
+// Estilos específicos para la página de registro (signup.html)
+
+#signup-container
+  .zona-redes
+    margin-top: -300px    // O el valor exacto que necesites, ej: -30px
+    margin-right: 0  // O el valor exacto que necesites
+
+  // --- SOLUCIÓN PARA EL AUTORRELLENO DEL NAVEGADOR ---
+  // Forzamos al navegador a usar nuestros estilos en los campos autorrellenados.
+  // Usamos un truco con box-shadow porque background-color a veces es ignorado.
+  input:-webkit-autofill,
+  input:-webkit-autofill:hover,
+  input:-webkit-autofill:focus,
+  input:-webkit-autofill:active
+    -webkit-text-fill-color: var(--azul-python) !important
+    -webkit-box-shadow: 0 0 0 30px var(--amarillo-python) inset !important
+    box-shadow: 0 0 0 30px var(--amarillo-python) inset !important
+

@@ -1,0 +1,75 @@
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pdb
+*.egg
+*.egg-info/
+*.eggs/
+.Python
+
+# Virtual environments
+env/
+venv/
+ENV/
+.venv/
+
+# Django stuff
+*.sqlite3
+db.sqlite3
+local_settings.py
+.env
+.env.*
+*.bak
+*.tmp
+
+# SASS / CSS
+*.css.map
+*.sass-cache
+*.scssc
+*.sassc
+
+# Static files and compilations
+*.log
+*.pot
+*.mo
+*.orig
+*.psd
+*.ai
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Node modules (if ever used)
+node_modules/
+
+# System files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Temporary files
+*.swp
+*.swo
+*~
+
+# Compiled translations
+locale/**/__pycache__/
+
+# Erroneous images
+blog/static/blog/images/logo_x.png.png
+
+# Coverage and testing
+htmlcov/
+.coverage
+.cache/
+.pytest_cache/
+
+# Django migrations cache
+**/migrations/__pycache__/
+
+# General __pycache__
+**/__pycache__/

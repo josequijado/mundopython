@@ -1,0 +1,65 @@
+// En blog/static/blog/sass/common/_redes_sociales.sass
+
+.zona-redes
+  display: flex
+  flex-direction: column
+  align-items: flex-end
+  gap: 2px // Separación entre botones
+  margin-top: -170px
+  margin-right: 120px
+
+.btn-social
+  display: flex
+  justify-content: space-between
+  align-items: center
+  padding: 0 20px
+  height: 52px
+  width: 320px
+  border-radius: 8px
+  font-size: 1rem
+  font-weight: bold
+  color: white
+  cursor: pointer
+  perspective: 800px
+  backface-visibility: hidden
+  transition: transform 0.3s ease
+  transform-style: preserve-3d
+  animation: btn-giro-in 1.2s ease-in-out forwards
+
+  &:hover
+    animation: bump 0.4s ease-in-out
+
+@keyframes bump
+  0%
+    transform: scale(1)
+  30%
+    transform: scale(1.08)
+  60%
+    transform: scale(0.96)
+  100%
+    transform: scale(1)
+
+.texto-btn
+  text-align: left
+  flex-grow: 1
+
+.icono-red
+  height: 48px
+  width: auto
+  margin-left: 10px
+
+// Colores originales por red
+.btn-google
+  background-color: #DB4437
+
+.btn-facebook
+  background-color: #3b5998
+
+.btn-github
+  background-color: #24292e
+
+.btn-x
+  background-color: #1da1f2
+
+.btn-instagram
+  background: linear-gradient(135deg, #fccc63, #e95950, #bc2a8d, #8a3ab9)

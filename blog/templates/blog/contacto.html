@@ -1,0 +1,63 @@
+{% extends "blog/base.html" %}
+
+{% block head_title %}{% trans "Contacto" %}{% endblock head_title %}
+
+{% block contenido %}
+<div class="container-fluid bg-amarillo-python py-5">
+    <div class="row justify-content-center">
+        <div class="col-md-10 col-lg-8">
+
+            <h2 class="text-center mb-4 fw-bold text-python-blue">{% trans "Ponte en Contacto" %}</h2>
+            <p class="text-center mb-5 intro-contacto">{% trans "¿Tienes alguna duda, sugerencia o quieres colaborar? Rellena el siguiente formulario y te responderemos lo antes posible." %}</p>
+
+            <div class="card shadow-sm">
+                <div class="card-body p-4 p-md-5 card-body-amarillo">
+                    <form method="post" enctype="multipart/form-data" novalidate class="campos-formulario-amarillos" autocomplete="off">
+                        {% csrf_token %}
+                        <div class="row d-flex">
+                            <div class="col-md-6">
+                                <div class="mb-3">
+                                    <label for="{{ form.nombre.id_for_label }}" class="form-label">{% trans "Tu Nombre" %} *</label>
+                                    {# 2. USAMOS LA HERRAMIENTA PARA AÑADIR EL PLACEHOLDER #}
+                                    {{ form.nombre|add_attr:"placeholder:Tu nombre real" }}
+                                </div>
+                                <div class="mb-3">
+                                    <label for="{{ form.email.id_for_label }}" class="form-label">{% trans "Tu Email" %} *</label>
+                                    {{ form.email|add_attr:"placeholder:tu@email.com" }}
+                                </div>
+                                <div class="mb-3">
+                                    <label for="{{ form.asunto.id_for_label }}" class="form-label">{% trans "Asunto" %} *</label>
+                                    {{ form.asunto|add_attr:"placeholder:El motivo de tu consulta" }}
+                                </div>
+                            </div>
+                            <div class="col-md-6 d-flex flex-column">
+                                <div class="mb-3 d-flex flex-column flex-grow-1">
+                                    <label for="{{ form.mensaje.id_for_label }}" class="form-label">{% trans "Mensaje" %} *</label>
+                                    {{ form.mensaje|add_attr:"placeholder:Mínimo 20 caracteres, máximo 1000." }}
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row mt-3 align-items-end">
+                            <div class="col-md-9">
+                                <div class="mb-3">
+                                    <label class="form-label">{% trans "Archivo Adjunto (Opcional)" %}</label>
+                                    <div class="custom-file-input">
+                                        {{ form.adjunto }}
+                                        <label for="id_adjunto_personalizado" class="btn-buscar-archivo">{% trans "Buscar" %}</label>
+                                        <span class="nombre-archivo">{% trans "Ningún archivo seleccionado" %}</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <div class="d-grid mb-3">
+                                    <button type="submit" class="btn btn-enviar btn-lg">{% trans "Enviar Mensaje" %}</button>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock contenido %}

@@ -1,0 +1,62 @@
+// Base común para todos los botones
+%btn-base
+  display: inline-block
+  text-align: center
+  font-weight: 600
+  text-decoration: none
+  padding: .5rem 1rem
+  border-radius: 6px
+
+// Colores para botones
+.btn-yellow
+  @extend %btn-base
+  background: var(--amarillo-python)
+  color: var(--azul-python)
+
+.btn-yellow:hover
+  filter: brightness(1.1)
+
+.btn-blue
+  @extend %btn-base
+  background: var(--azul-python)
+  color: var(--amarillo-python)
+
+.btn-blue:hover
+  filter: brightness(1.1)
+
+// Posicionamiento especial para el botón de contacto en el pie
+.btn-contacto
+  margin-left: auto
+
+// Contenedor de botones agrupados
+.btn-group
+  display: grid
+  grid-template-columns: 1fr 1fr
+  gap: var(--gap-botones)
+  width: max-content
+
+.btn-registro
+  grid-column: 1
+
+.btn-acceso
+  grid-column: 2
+
+.btn-pass
+  grid-column: 1 / -1
+
+.btn-enviar
+  @extend %btn-base
+  background-color: var(--azul-python)
+  color: var(--amarillo-python)
+  font-weight: bold
+  font-size: 1.1rem
+  // Añadimos una transición suave para que el efecto no sea brusco
+  transition: transform 0.2s ease-in-out
+  
+  &:hover
+    // Forzamos los colores originales para que no cambien
+    background-color: var(--azul-python)
+    color: var(--amarillo-python)
+
+    // En lugar del filtro, ahora aplicamos un ligero escalado
+    transform: scale(1.03) //Lo agrandamos un 3%, un efecto sutil

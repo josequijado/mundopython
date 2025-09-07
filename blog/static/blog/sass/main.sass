@@ -1,0 +1,41 @@
+// En blog/static/blog/sass/main.sass
+
+// ====================================================================
+// ARCHIVO DE ESTILOS PRINCIPAL
+// ====================================================================
+
+// 1. Herramientas y Configuración
+// --------------------------------------------------------------------
+// (Importamos nuestras variables y botones primero para que estén disponibles)
+@import "common/variables"
+@import "common/botones"
+
+
+// 2. Librerías Externas
+// --------------------------------------------------------------------
+@import "../../../../node_modules/bootstrap/scss/bootstrap"
+
+
+// 3. Estilos Base y de Componentes Propios
+// --------------------------------------------------------------------
+@import "base"
+@import "layout"
+@import "common/componentes"
+@import "common/estructura"
+@import "common/forms"
+
+
+// 4. Estilos Específicos de Páginas
+// --------------------------------------------------------------------
+@import "buscador"
+@import "categorias"
+@import "presentation"
+@import "contacto"
+@import "signup"
+@import "login"
+@import "password_reset"
+@import "common/404"
+@import "common/redes_sociales"
+
+// IMPORTANTE: Este va el último de todos
+@import "common/overrides"

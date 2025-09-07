@@ -1,0 +1,17 @@
+En la primera imagen estás viendo como nos quedó el formulario de contacto. En la segunda estás viendo el estado provisional del formulario de registro. El formulario de contacto está genial. lo vamos a usar como pauta para los demás formularios. Te digo, a grosso modo, lo que necesitamos en el de registro.
+
+
+1) Las etiquetas están en inglés. Dado que el blog entero va destinado a hispano hablantes, hay que ponerlas traducidas al castellano. No a alguna versión latina del español, al español de España.
+
+2) Al ser un formulario para usuarios no registrados tenemos que poner aquí el mismo bloque de opciones de registro con redes sociales que hay en la página principal. No sé si sería adecuado, por ejemplo, sacar ese bloque a un módulo especial en common, tanto para el html, como para el sass y el css, e importarlo en la página principal y en el formulario especúfco de registro. El comportamiento no sería exactamente el mismo. En la página principal ese bloque desaparece cuando el usuario está autenticado. En la página de registro eso no sería específicamente necesario, porque todo el formulario de registro no debe ser accesible cuando el usuario esté autenticado. El botón de registro ya desaparece en la página principal, eso está bien. Sin embargo, con el usuario autenticado, incluso si teclea la url de registro se le debe remitir a la página principal. Ya no debe poder accder a la página de registro.
+
+3) Todo el formulario se debe distribuir para que quede lo más compacto, organizado y elegante posible, en la misma línea que el el formulario de contacto, que ya lo hemos dado por bueno. Esto es una cuestión de optimizar el diseño.
+
+
+Son varias cosas, y ya sabes que yo tengo tendencia a abrumarme y agobiarme en seguida. Es un defecto de carácter que debo trabajarme, pero de momento es lo que hay, así que, una vez más, te ruego que tengas en cuenta mis peticiones, pero que las desarrolles lo más paso a paso posible. Me das un solo paso, lo probamos, y pasamos a lo siguiente.
+
+
+Emplea para esto la experiencia que hemos adquirido con el formulario de contacto. Todo: colores, tamños. bordes de campos, colocación.... todo. Ha sido un camino largo y dificil, hasta que logramos un resultado óptimo, pero toda esa experiencia debería sernos útil ahora, t en los sucesivos formularios.
+
+
+Crees que se puede lograr lo que he propuesto? Tienes alguna sugerencia que pueda mejorar lo que pretendemos? mis oidos y mi mente están abiertos a tu conocimiento y experiencia "personal" sobre diseño y desarrollo, y te la agradezco de antemano. 

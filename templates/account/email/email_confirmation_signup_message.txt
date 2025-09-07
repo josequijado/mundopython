@@ -1,0 +1,15 @@
+
+{% blocktrans %}Hola {{ user.username }},{% endblocktrans %}
+
+{% blocktrans %}¡Bienvenido/a a MundoPython.es!{% endblocktrans %}
+
+{% blocktrans %}Por favor, haz clic en el siguiente enlace:{% endblocktrans %}
+{{ activate_url }}
+
+{% blocktrans %}Si el enlace no funciona, por favor, copia y pega la siguiente URL en tu navegador:{% endblocktrans %}
+{{ activate_url }}
+
+{% blocktrans %}¡Gracias por unirte a nuestra comunidad!{% endblocktrans %}
+
+{% blocktrans %}El equipo de MundoPython.es{% endblocktrans %}
+
